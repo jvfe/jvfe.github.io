@@ -9,6 +9,16 @@ banner: /files/about_art.webp
 <figcaption>Presenting my work at the Francis Crick Institute (2024)</figcaption>
 </figure>
 
+## 2026 – Present
+
+### Visiting Predoctoral Fellow — EMBL-EBI
+
+Visiting predoctoral fellow in [Evangelia Petsalaki's group](https://www.ebi.ac.uk/research/petsalaki) at the European Bioinformatics Institute (EMBL-EBI) in Hinxton, UK.
+
+### Bioinformatics Expert — Mercor
+
+Worked on a long-term project focused on the usage of AI in scientific disciplines, primarily biology. Co-led a team of over 50 experts throughout the project — assisting in raising and solving issues and developing engineering documentation — and built technical solutions for project-specific challenges using Python and AI assistants.
+
 ## 2025
 
 ### Bioinformatician — Sepal AI
